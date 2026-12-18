@@ -9,7 +9,6 @@
               - stop: {}
             jq:
               expression: ""
-              source: common
         - step:
             description: "To do: Mapping"
         - log:
@@ -18,7 +17,6 @@
             description: Matrix
             uri: kamelet
             parameters:
-              room: "{{matrix.room}}"
               templateId: matrix-sink
+              room: "{{matrix.room}}"
               token: "{{matrix.token}}"
-      variableReceive: common

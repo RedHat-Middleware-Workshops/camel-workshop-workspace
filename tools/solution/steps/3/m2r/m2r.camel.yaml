@@ -1,5 +1,4 @@
 - route:
-    id: route-9664
     description: Matrix to RocketChat
     from:
       description: Matrix
@@ -10,13 +9,11 @@
         token: "{{matrix.token}}"
       steps:
         - filter:
-            id: filter-1773
             steps:
               - stop:
-                  id: stop-2721
+                  id: stop-4074
             jq:
               expression: .text | test("<b>.*@.*</b>")
-              source: matrix
         - step:
             id: kaoto-datamapper-90a3f4e
             steps:
@@ -25,6 +22,7 @@
                   uri: xslt-saxon:kaoto-datamapper-90a3f4e.xsl
                   parameters:
                     failOnNullBody: false
+                    useJsonBody: true
         - log:
             message: ${body}
         - to:
@@ -34,5 +32,3 @@
               templateId: rocketchat-sink
               token: "{{rocketchat.token}}"
               userid: "{{rocketchat.userid}}"
-            disabled: false
-      variableReceive: matrix

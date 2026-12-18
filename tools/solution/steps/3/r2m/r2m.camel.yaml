@@ -6,18 +6,13 @@
       parameters:
         path: /webhook
       steps:
-        - convertVariableTo:
-            name: rocketchat
-            type: String
         - filter:
             steps:
               - stop: {}
             expression:
               jq:
                 expression: .text | test("\\*.*@.*:\\*")
-                source: rocketchat
         - step:
             description: "To do: Mapping"
         - log:
             message: ${body}
-      variableReceive: rocketchat

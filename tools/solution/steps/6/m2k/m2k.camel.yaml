@@ -1,22 +1,18 @@
 - route:
-    id: route-9664
     description: Matrix to Kafka
     from:
       description: Matrix
       uri: kamelet
       parameters:
-        room: "{{matrix.room}}"
         templateId: matrix-source
+        room: "{{matrix.room}}"
         token: "{{matrix.token}}"
       steps:
         - filter:
-            id: filter-1773
             steps:
-              - stop:
-                  id: stop-2721
+              - stop: {}
             jq:
               expression: .text | test("<b>.*@.*</b>")
-              source: matrix
         - step:
             id: kaoto-datamapper-7a118d28
             steps:
@@ -25,6 +21,7 @@
                   uri: xslt-saxon:kaoto-datamapper-7a118d28.xsl
                   parameters:
                     failOnNullBody: false
+                    useJsonBody: true
         - log:
             message: ${body}
         - to:
@@ -32,4 +29,3 @@
             parameters:
               brokers: my-cluster-kafka-bootstrap:9092
               topic: myroom
-      variableReceive: matrix

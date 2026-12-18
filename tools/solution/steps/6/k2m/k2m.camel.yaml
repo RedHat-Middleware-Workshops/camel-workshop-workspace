@@ -10,10 +10,8 @@
         - filter:
             steps:
               - stop: {}
-            disabled: false
             jq:
               expression: .source == "matrix"
-              source: common
         - step:
             id: kaoto-datamapper-47762710
             steps:
@@ -22,13 +20,13 @@
                   uri: xslt-saxon:kaoto-datamapper-47762710.xsl
                   parameters:
                     failOnNullBody: false
+                    useJsonBody: true
         - log:
             message: ${body}
         - to:
             description: Matrix
             uri: kamelet
             parameters:
-              room: "{{matrix.room}}"
               templateId: matrix-sink
+              room: "{{matrix.room}}"
               token: "{{matrix.token}}"
-      variableReceive: common

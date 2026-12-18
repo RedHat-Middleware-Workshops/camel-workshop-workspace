@@ -1,116 +1,117 @@
 {
 	"kaoto-datamapper-90a3f4e": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"matrix": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/matrix-in.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [
 				"support/schemas/rocketchat-out.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-90a3f4e.xsl"
+		"xsltPath": "kaoto-datamapper-90a3f4e.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	},
 	"kaoto-datamapper-5ca3cd77": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"rocketchat": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/rocketchat-in.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [
 				"support/schemas/matrix-out.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-5ca3cd77.xsl"
+		"xsltPath": "kaoto-datamapper-5ca3cd77.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	},
 	"kaoto-datamapper-7a118d28": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"matrix": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/matrix-in.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [
 				"support/schemas/common.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-7a118d28.xsl"
+		"xsltPath": "kaoto-datamapper-7a118d28.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	},
 	"kaoto-datamapper-a02d6e81": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"common": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/common.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [
 				"support/schemas/rocketchat-out.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-a02d6e81.xsl"
+		"xsltPath": "kaoto-datamapper-a02d6e81.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	},
 	"kaoto-datamapper-47762710": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"common": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/common.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [
 				"support/schemas/matrix-out.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-47762710.xsl"
+		"xsltPath": "kaoto-datamapper-47762710.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	},
 	"kaoto-datamapper-eacd7d5c": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"rocketchat": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/rocketchat-in.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [

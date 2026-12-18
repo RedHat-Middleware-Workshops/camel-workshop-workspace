@@ -1,5 +1,4 @@
 - route:
-    id: route-9664
     description: Matrix to RocketChat
     from:
       description: Matrix
@@ -17,6 +16,7 @@
                   uri: xslt-saxon:kaoto-datamapper-90a3f4e.xsl
                   parameters:
                     failOnNullBody: false
+                    useJsonBody: true
         - log:
             message: ${body}
         - to:
@@ -26,4 +26,3 @@
               templateId: rocketchat-sink
               token: "{{rocketchat.token}}"
               userid: "{{rocketchat.userid}}"
-      variableReceive: matrix

@@ -1,8 +1,6 @@
 - route:
-    id: route-3093
     description: Kafka to RocketChat
     from:
-      id: from-2541
       description: Kafka
       uri: kafka
       parameters:
@@ -10,13 +8,10 @@
         topic: myroom
       steps:
         - filter:
-            id: filter-1773
             steps:
-              - stop:
-                  id: stop-2721
+              - stop: {}
             jq:
               expression: .source == "rocketchat"
-              source: common
         - step:
             id: kaoto-datamapper-a02d6e81
             steps:
@@ -25,6 +20,7 @@
                   uri: xslt-saxon:kaoto-datamapper-a02d6e81.xsl
                   parameters:
                     failOnNullBody: false
+                    useJsonBody: true
         - log:
             message: ${body}
         - to:
@@ -34,5 +30,3 @@
               templateId: rocketchat-sink
               token: "{{rocketchat.token}}"
               userid: "{{rocketchat.userid}}"
-            disabled: false
-      variableReceive: common

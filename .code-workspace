@@ -1,6 +1,17 @@
 {
 	"settings": {
 		"kaoto.colorTheme": "light",
+		"kaoto.executor.type": "camel-launcher",
+		"kaoto.canvasLayoutDirection": "Horizontal",
+		"kaoto.runtimeCatalogName": "Camel Main 4.22.2",
+		"kaoto.catalog.url": "https://raw.githubusercontent.com/KaotoIO/camel-catalog/refs/heads/main/catalog/index.json",
+
+		"kaoto.localKameletDirectories": [
+			".",
+			"./kamelets",
+			"/projects/workshop/support/kamelets"
+		],
+		
 		"telemetry.feedback.enabled": false,
 		"redhat.telemetry.enabled": false,
 		"security.workspace.trust.enabled": false,

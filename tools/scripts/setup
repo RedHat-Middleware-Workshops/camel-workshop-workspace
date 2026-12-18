@@ -13,8 +13,8 @@ LAB=$PATH_PROJECT/lab
 # Point Camel JBang to SNAPSHOT
 # grep -rl camel /home/user/.jbang/cache/urls | grep CamelJBang.java | xargs sed -i 's/version:4.*}/version:4.8.0-SNAPSHOT}/g'
 
-# Set Java 17
-export JAVA_HOME=$JAVA_HOME_17
+# Set Java 21
+export JAVA_HOME=$JAVA_HOME_21
 
 # Only execute setup script if chosen workspace matches LLM project
 if [  $PWD == $PATH_PROJECT ]; then

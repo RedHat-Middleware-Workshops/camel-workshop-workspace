@@ -1,13 +1,7 @@
 - route:
     description: Matrix to RocketChat
     from:
-      description: Matrix
-      uri: kamelet
-      parameters:
-        templateId: matrix-source
-        room: "{{matrix.room}}"
-        token: "{{matrix.token}}"
-      variableReceive: matrix
+      description: "To do: Matrix"
       steps:
         - log:
-            message: ${variable.matrix}
+            message: ${body}
