@@ -1,5 +1,4 @@
 - route:
-    id: route-4668
     description: Discord to Kafka
     from:
       description: Discord
@@ -12,7 +11,6 @@
               - stop: {}
             jq:
               expression: .d.author.bot == true
-              source: discord
         - step:
             id: kaoto-datamapper-72a80f87
             steps:
@@ -21,6 +19,7 @@
                   uri: xslt-saxon:kaoto-datamapper-72a80f87.xsl
                   parameters:
                     failOnNullBody: false
+                    useJsonBody: true
         - log:
             message: ${body}
         - to:
@@ -28,4 +27,3 @@
             parameters:
               brokers: my-cluster-kafka-bootstrap:9092
               topic: myroom
-      variableReceive: discord

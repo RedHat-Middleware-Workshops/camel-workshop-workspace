@@ -118,46 +118,53 @@
 				"support/schemas/common.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-eacd7d5c.xsl"
+		"xsltPath": "kaoto-datamapper-eacd7d5c.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	},
 	"kaoto-datamapper-5e9ba87a": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"common": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/common.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [
 				"support/schemas/discord-out.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-5e9ba87a.xsl"
+		"xsltPath": "kaoto-datamapper-5e9ba87a.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	},
 	"kaoto-datamapper-72a80f87": {
 		"sourceBody": {
-			"type": "Primitive"
-		},
-		"sourceParameters": {
-			"discord": {
-				"type": "JSON Schema",
-				"filePath": [
+			"type": "JSON Schema",
+			"filePath": [
 					"support/schemas/discord-in.json"
-				]
-			}
+			]
 		},
+		"sourceParameters": {},
 		"targetBody": {
 			"type": "JSON Schema",
 			"filePath": [
 				"support/schemas/common.json"
 			]
 		},
-		"xsltPath": "kaoto-datamapper-72a80f87.xsl"
+		"xsltPath": "kaoto-datamapper-72a80f87.xsl",
+		"namespaceMap": {
+				"xs": "http://www.w3.org/2001/XMLSchema",
+				"fn": "http://www.w3.org/2005/xpath-functions",
+				"xsl": "http://www.w3.org/1999/XSL/Transform"
+		}
 	}
 }

@@ -5,14 +5,13 @@
       uri: direct
       parameters:
         name: main-process
-      variableReceive: discord
       steps:
         - filter:
             description: "To do: Filter"
             steps:
               - stop: {}
             jq:
-              source: discord
+              expression: ""
         - step:
             description: "To do: Mapping"
         - log:
