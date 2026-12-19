@@ -21,6 +21,7 @@
                   parameters:
                     failOnNullBody: false
                     useJsonBody: true
+                    secureProcessing: false
         - log:
             message: ${body}
         - to:

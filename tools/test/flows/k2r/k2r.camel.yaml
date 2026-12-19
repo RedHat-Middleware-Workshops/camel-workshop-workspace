@@ -25,6 +25,7 @@
                   uri: xslt-saxon:kaoto-datamapper-a02d6e81.xsl
                   parameters:
                     failOnNullBody: false
+                    secureProcessing: false
         - log:
             message: ${body}
         - to:
